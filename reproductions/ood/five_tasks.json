@@ -1,0 +1,134 @@
+{
+  "dataset": "vif",
+  "checkpoint": {
+    "epoch": 300,
+    "weights": "ema",
+    "sha256": "8660f9ae5a526758269b3bdc30c1fdcf7ccdd287c2bfec345ae70b4c17ad907d"
+  },
+  "blocks": {
+    "ood": [
+      {
+        "dataset": "vif",
+        "subject": "sub-01",
+        "enc_image_raw": 0.25608211755752563,
+        "enc_image_nc": 0.6276177167892456,
+        "dec_image_top1_pct": 90.99999999999999,
+        "dec_caption_cider_x100": 8.576164747819037,
+        "xreg_raw": 0.3308965773745017,
+        "xreg_nc": 0.9256736627130797,
+        "xreg_image_raw": 0.4546507615031618,
+        "xreg_image_nc": 1.2237162842895046
+      },
+      {
+        "dataset": "vif",
+        "subject": "sub-03",
+        "enc_image_raw": 0.271246075630188,
+        "enc_image_nc": 0.6443625688552856,
+        "dec_image_top1_pct": 93.21111111111112,
+        "dec_caption_cider_x100": 10.038119798374128,
+        "xreg_raw": 0.323566131825958,
+        "xreg_nc": 0.9066166535019875,
+        "xreg_image_raw": 0.45255119459969656,
+        "xreg_image_nc": 1.2052208457674298
+      },
+      {
+        "dataset": "vif",
+        "subject": "sub-05",
+        "enc_image_raw": 0.2786855399608612,
+        "enc_image_nc": 0.6993188858032227,
+        "dec_image_top1_pct": 92.54444444444442,
+        "dec_caption_cider_x100": 10.076505295768982,
+        "xreg_raw": 0.3307724737308242,
+        "xreg_nc": 0.952133662547126,
+        "xreg_image_raw": 0.4563421778606646,
+        "xreg_image_nc": 1.254976597699252
+      },
+      {
+        "dataset": "vif",
+        "subject": "sub-06",
+        "enc_image_raw": 0.205021470785141,
+        "enc_image_nc": 0.5991049408912659,
+        "dec_image_top1_pct": 71.47777777777779,
+        "dec_caption_cider_x100": 8.622263673442722,
+        "xreg_raw": 0.3165254875485386,
+        "xreg_nc": 0.9957270122000149,
+        "xreg_image_raw": 0.4129129763160433,
+        "xreg_image_nc": 1.2744415589741298
+      },
+      {
+        "dataset": "vif",
+        "subject": "sub-07",
+        "enc_image_raw": 0.18652240931987762,
+        "enc_image_nc": 0.5424250960350037,
+        "dec_image_top1_pct": 77.8,
+        "dec_caption_cider_x100": 8.43646020321195,
+        "xreg_raw": 0.30342218801379206,
+        "xreg_nc": 0.9640972697309085,
+        "xreg_image_raw": 0.3856161756174905,
+        "xreg_image_nc": 1.2028128010886057
+      }
+    ],
+    "test_4rep": [
+      {
+        "dataset": "vif",
+        "subject": "sub-01",
+        "enc_image_raw": 0.23128044605255127,
+        "enc_image_nc": 0.5467519164085388,
+        "dec_image_top1_pct": 98.75,
+        "dec_caption_cider_x100": 10.919131250294996,
+        "xreg_raw": 0.306990283908266,
+        "xreg_nc": 0.862446692405325,
+        "xreg_image_raw": 0.43151763713721075,
+        "xreg_image_nc": 1.148495639815475
+      },
+      {
+        "dataset": "vif",
+        "subject": "sub-03",
+        "enc_image_raw": 0.2579685151576996,
+        "enc_image_nc": 0.6053101420402527,
+        "dec_image_top1_pct": 99.58333333333333,
+        "dec_caption_cider_x100": 9.932463728496984,
+        "xreg_raw": 0.295322827941605,
+        "xreg_nc": 0.8331214381115777,
+        "xreg_image_raw": 0.4300426994051252,
+        "xreg_image_nc": 1.1398461631366186
+      },
+      {
+        "dataset": "vif",
+        "subject": "sub-05",
+        "enc_image_raw": 0.25469133257865906,
+        "enc_image_nc": 0.6075664758682251,
+        "dec_image_top1_pct": 99.58333333333333,
+        "dec_caption_cider_x100": 10.75901986302146,
+        "xreg_raw": 0.29913289991743636,
+        "xreg_nc": 0.8577519792950514,
+        "xreg_image_raw": 0.4282040577946287,
+        "xreg_image_nc": 1.1536391232952927
+      },
+      {
+        "dataset": "vif",
+        "subject": "sub-06",
+        "enc_image_raw": 0.1885552555322647,
+        "enc_image_nc": 0.5316106677055359,
+        "dec_image_top1_pct": 74.58333333333333,
+        "dec_caption_cider_x100": 9.169922544576243,
+        "xreg_raw": 0.31178199521132877,
+        "xreg_nc": 0.9778316378593445,
+        "xreg_image_raw": 0.40780728885105677,
+        "xreg_image_nc": 1.24888642174857
+      },
+      {
+        "dataset": "vif",
+        "subject": "sub-07",
+        "enc_image_raw": 0.17982997000217438,
+        "enc_image_nc": 0.522017240524292,
+        "dec_image_top1_pct": 84.16666666666667,
+        "dec_caption_cider_x100": 10.075781225723848,
+        "xreg_raw": 0.30736122173922403,
+        "xreg_nc": 0.9819387048482895,
+        "xreg_image_raw": 0.3931839142526899,
+        "xreg_image_nc": 1.2288559811455864
+      }
+    ]
+  }
+}

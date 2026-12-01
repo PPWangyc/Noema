@@ -1,0 +1,20 @@
+subject: subj01
+data:
+  dataset: nsd
+  nsd_root: data/nsd/source
+  subjects:
+  - subj01
+  - subj02
+  - subj03
+  - subj04
+  - subj05
+  - subj06
+  - subj07
+  - subj08
+  modalities:
+    caption:
+      cache_path: data/nsd/cache/nsd_desc-captions_coco_human_allsub.h5
+      tokenizer_name: data/huggingface/all-mpnet-base-v2-tokenizer
+      max_len: 32
+      sources:
+      - human

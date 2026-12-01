@@ -1,0 +1,19 @@
+# Locally prepared data, weights, and run products
+/data/
+/checkpoints/
+/outputs/
+/runs/
+*.pt
+*.ckpt
+*.safetensors
+
+# Local environment
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Local builds and editable installs
+/build/
+/dist/
+*.egg-info/

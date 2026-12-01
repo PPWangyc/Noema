@@ -1,0 +1,100 @@
+# Paper joint configuration (nsd-table1). Paths are relative to the repository root.
+subject: subj01
+data:
+  dataset: nsd
+  nsd_root: data/nsd/source
+  data_dir: data
+  subjects: [subj01, subj02, subj05, subj07]
+  modalities:
+    dinov3: {cache_path: data/nsd/cache/nsd_desc-DINOv3small_patchtokens_mindeye2-224_allsub.h5, has_cls: true}
+    caption: {cache_path: data/nsd/cache/nsd_desc-captions_coco_human_allsub.h5, tokenizer_name: data/huggingface/all-mpnet-base-v2-tokenizer}
+  nc_threshold: null
+  report_all_rois: true
+  split: nsd_shared1000
+  val_frac: 0.0
+  split_seed: 0
+model:
+  hidden_dim: 384
+  image_output_head: {modality: dinov3, architecture: mlp3}
+  fmri:
+    tokenizer: roi_linear
+    voxels_per_token: 80
+    adaptive_input_token_budget: 0
+    partial_k_dist: single
+    readout_normalization: sqrt_count
+    decoder_queries_per_token: 1
+    independent_decoder_queries: false
+    decoder_attention: standard
+    decoder_eval_parent_chunk_size: 32
+  masking:
+    scheme: task_mixture
+    task_weights: {enc_image: 1.0, dec_image: 2.0, dec_caption: 1.0, xreg: 6.0, xreg_image: 3.0, enc_caption: 0.0, enc_image_caption: 0.0, xreg_caption: 0.0, xreg_image_caption: 0.0}
+    core_region_probability: 0.0
+  encoder: {num_layers: 2, num_heads: 6, mlp_ratio: 4, dropout: 0.1}
+  decoder: {num_layers: 2, num_heads: 6, mlp_ratio: 4, dropout: 0.1}
+  caption: {any_to_any: true, num_layers: 2, num_heads: 6, mlp_ratio: 4, dropout: 0.1, shared_decoder: true}
+  split: {min_encoder: 1, min_decoder: 1}
+training:
+  seed: 0
+  exploratory_test_selection: true
+  present_roi_sampling: true
+  selection_reference:
+    path: configs/selection/nsd.json
+    sha256: 5e3f7dfc32f335a187e203b01ed2e77105252d50b6e566d1aa18a63322bea27d
+  batch_size: 64
+  num_epochs: 600
+  task_weight_schedule:
+    - start_epoch: 201
+      task_weights: {enc_image: 1.0, dec_image: 2.0, dec_caption: 0.5, xreg: 6.0, xreg_image: 3.0, enc_caption: 0.0, enc_image_caption: 0.0, xreg_caption: 0.0, xreg_image_caption: 0.0}
+    - start_epoch: 401
+      task_weights: {enc_image: 1.0, dec_image: 2.0, dec_caption: 0.25, xreg: 3.0, xreg_image: 3.0, enc_caption: 0.0, enc_image_caption: 0.0, xreg_caption: 0.0, xreg_image_caption: 0.0}
+  num_workers: 4
+  mixed_precision: bf16
+  grad_clip_norm: 0.1
+  early_stop_patience: 61
+  val_metric: five_task
+  core5_protocol: single_roi_nc_v1
+  val_every: 10
+  log_every: 10
+  save_per_task_best: false
+  ema_decay: 0.999
+  modality_weights: {fmri: 1.0, caption: 0.1}
+  average_repeats: false
+  fit_monitor: {every: 20, num_images: 471, seed: 0}
+  five_task_aggregation: minimum
+  image_retrieval_loss:
+    objective: mindeye
+    mse_weight: 0.0
+    modality: dinov3
+    cosine_weight: 0.0
+    contrastive_weight: 1.0
+    mixup_fraction: 1.0
+    mixco_temperature: 0.006
+    softclip_temperature_start: 0.004
+    softclip_temperature_end: 0.0075
+    mixco_beta: 0.15
+    mixco_selection_probability: 0.5
+  mixup: {alpha: 0.4, probability: 1.0, tasks: [enc_image, dec_image, xreg_image]}
+  multi_source_roi: {probability: {xreg: 1.0, xreg_image: 1.0}, k_dist: loguniform}
+  fmri_target_parent_budget: null
+optimizer:
+  type: AdamW
+  lr: 0.0002
+  weight_decay: 0.05
+  scheduler: constant_then_cosine
+  decay_start_epoch: 201
+  min_lr_ratio: 0.1
+  warmup_pct: 0.000218
+  selective_weight_decay: true
+  per_voxel_weight_decay: 0.0
+  per_voxel_lr_multiplier: 3.0
+  betas: [0.9, 0.95]
+  per_task_state: true
+output:
+  dir: outputs/nsd/joint
+evaluation:
+  require_five_tasks: true
+  image_modality: dinov3
+  region_matrices: true
+  save_predictions: false
+  run_at_training_end: true

@@ -1,0 +1,52 @@
+{
+  "laion": {
+    "cache_images": 25052,
+    "image_ids_sha256": "788f32d34fc739d1d9522d87a9998a15d05753438ce03b3c1b563189c07358a1",
+    "sampled_patch_tokens_sha256": "3875ed8a7914369ecabb0a7a0038dbb51e500c63ef5f790fdf14136f0b566f83",
+    "subjects": {
+      "sub-01": {
+        "train": "7e6dcbf733b02e14ed5223a080c7a45c078e0bbd011116921f43f545467f3f12",
+        "test": "33fb0b2cd8ff7980c976ed33f2d7f94d65ab20250235d095ab12ef6be25b54db"
+      },
+      "sub-03": {
+        "train": "78c789d62f2faa09e61cbfb75ed97217693f98f0d4451f5ced435cf067a8d56f",
+        "test": "33fb0b2cd8ff7980c976ed33f2d7f94d65ab20250235d095ab12ef6be25b54db"
+      },
+      "sub-05": {
+        "train": "04b402dad8e6da90e19afc2b3b39b085a076487eda422c5331402488cde2f484",
+        "test": "33fb0b2cd8ff7980c976ed33f2d7f94d65ab20250235d095ab12ef6be25b54db"
+      },
+      "sub-06": {
+        "train": "78742160679aef2f11125e89dfa5d9d90541e4bcfc608749c334d2cc44d91f49",
+        "test": "33fb0b2cd8ff7980c976ed33f2d7f94d65ab20250235d095ab12ef6be25b54db"
+      },
+      "sub-07": {
+        "train": "50ef53d0ef7d22d59638bcdd3bbe39f7f11f2f6cb20ecc4429d7e20da91bce04",
+        "test": "33fb0b2cd8ff7980c976ed33f2d7f94d65ab20250235d095ab12ef6be25b54db"
+      }
+    }
+  },
+  "nsd": {
+    "cache_images": 70566,
+    "image_ids_sha256": "e9c31750e0c62d5202a8dc818b3858badd4e751ca8c904e44bb11b2f000d37e6",
+    "sampled_patch_tokens_sha256": "cb518fd2263e1a6c7a0dc4c6f653461628ad353db99077fdb8e603d4977a8ab1",
+    "subjects": {
+      "subj01": {
+        "train": "1e8e4088a292436985e055e6f9e1ab1a3bef0dda73d647dbd2d2a75d9d8ab028",
+        "test": "f1ca9e706a28936c10d88ffe6b6f2a45920ce0060bd46af5d149ac371cd52394"
+      },
+      "subj02": {
+        "train": "58621db76044216f0b04d7aee36169db83bc2502a613cb00ca19da0ac4f2a430",
+        "test": "f1ca9e706a28936c10d88ffe6b6f2a45920ce0060bd46af5d149ac371cd52394"
+      },
+      "subj05": {
+        "train": "2552d93c65c94d584541b1e1ff8697376fb0ed89a0296af19b6a4be331f24b89",
+        "test": "f1ca9e706a28936c10d88ffe6b6f2a45920ce0060bd46af5d149ac371cd52394"
+      },
+      "subj07": {
+        "train": "8f399e5b13bb9498e66b1e3ef613f2d924a348589e3de6afc957fa88c067e6cb",
+        "test": "f1ca9e706a28936c10d88ffe6b6f2a45920ce0060bd46af5d149ac371cd52394"
+      }
+    }
+  }
+}

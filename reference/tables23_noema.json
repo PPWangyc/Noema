@@ -1,0 +1,23 @@
+{
+  "sources_sha256": {
+    "tables/tab_task_ablation.tex": "0051e126b6c4382f84adea13c9ac7e50e7e2ba52830ebbcdf6212f3344c2333f",
+    "tables/tab_ablation_components.tex": "1a44207fa31a5e95acab76843b549c32b9a240483c89ee72bddf07d5a1206a7f"
+  },
+  "statistics": ["mean", "sample_sd"],
+  "datasets": {
+    "nsd": {
+      "enc_image": [".177", ".041"],
+      "dec_image": ["98.3", "1.9"],
+      "dec_caption": ["58.9", "4.5"],
+      "xreg": [".298", ".015"],
+      "xreg_image": [".382", ".016"]
+    },
+    "vif": {
+      "enc_image": [".326", ".026"],
+      "dec_image": ["96.0", "5.0"],
+      "dec_caption": ["11.2", "0.7"],
+      "xreg": [".342", ".006"],
+      "xreg_image": [".502", ".015"]
+    }
+  }
+}

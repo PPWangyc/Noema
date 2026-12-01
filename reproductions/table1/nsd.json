@@ -1,0 +1,57 @@
+{
+  "dataset": "nsd",
+  "checkpoint": {
+    "epoch": 590,
+    "weights": "raw"
+  },
+  "participants": [
+    {
+      "dataset": "nsd",
+      "subject": "subj01",
+      "enc_image_raw": 0.1828850507736206,
+      "enc_image_nc": 0.47272953391075134,
+      "dec_image_top1_pct": 99.96666666666667,
+      "dec_caption_cider_x100": 60.454042233304385,
+      "xreg_raw": 0.28103082662878126,
+      "xreg_nc": 1.112887585678926,
+      "xreg_image_raw": 0.3774319514632225,
+      "xreg_image_nc": 1.351405178125088
+    },
+    {
+      "dataset": "nsd",
+      "subject": "subj02",
+      "enc_image_raw": 0.19124823808670044,
+      "enc_image_nc": 0.45865416526794434,
+      "dec_image_top1_pct": 99.97777777777777,
+      "dec_caption_cider_x100": 56.261309285490015,
+      "xreg_raw": 0.2923064612998412,
+      "xreg_nc": 1.1493370578839228,
+      "xreg_image_raw": 0.3832167169222465,
+      "xreg_image_nc": 1.3550117818208842
+    },
+    {
+      "dataset": "nsd",
+      "subject": "subj05",
+      "enc_image_raw": 0.20699897408485413,
+      "enc_image_nc": 0.47492557764053345,
+      "dec_image_top1_pct": 96.16666666666666,
+      "dec_caption_cider_x100": 61.720352257255996,
+      "xreg_raw": 0.31583086159770135,
+      "xreg_nc": 0.9978524311273186,
+      "xreg_image_raw": 0.4013281795713637,
+      "xreg_image_nc": 1.1880855284355305
+    },
+    {
+      "dataset": "nsd",
+      "subject": "subj07",
+      "enc_image_raw": 0.11479568481445312,
+      "enc_image_nc": 0.3672018349170685,
+      "dec_image_top1_pct": 95.86666666666666,
+      "dec_caption_cider_x100": 57.0456583607529,
+      "xreg_raw": 0.30118037981015666,
+      "xreg_nc": 1.5596696016965088,
+      "xreg_image_raw": 0.3633708200520939,
+      "xreg_image_nc": 1.748886212154671
+    }
+  ]
+}

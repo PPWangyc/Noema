@@ -1,0 +1,16 @@
+subject: sub-01
+data:
+  data_dir: data
+  subjects:
+  - sub-01
+  - sub-03
+  - sub-05
+  - sub-06
+  - sub-07
+  modalities:
+    caption:
+      cache_path: data/stimuli/task-images_desc-captions_human_allsub.h5
+      tokenizer_name: data/huggingface/all-mpnet-base-v2-tokenizer
+      max_len: 32
+      sources:
+      - human

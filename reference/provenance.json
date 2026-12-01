@@ -1,0 +1,24 @@
+{
+  "main": {
+    "participant_scores_sha256": "0219ce8584507eeb4c75c4a19926b0972850d2fc0d86648ccb4be8750f802aa6",
+    "evaluations": {
+      "vif": {
+        "checkpoint": "laion-fmri",
+        "evaluation": "laion-table1",
+        "five_task_summary_sha256": "16ee6c5c605c952f0be98cbfde4f71755823841b1aca969e7fd297bf2396361b"
+      },
+      "nsd": {
+        "checkpoint": "nsd",
+        "evaluation": "nsd-table1",
+        "five_task_summary_sha256": "02ec9e27a009781e111e1eb7914c14953abbe2b39a5458e5671205613acce520"
+      }
+    }
+  },
+  "vif_ood": {
+    "checkpoint": "laion-fmri",
+    "source_report_sha256": {
+      "conditional_categories": "7c263352aa90f386d42c6d0380fdbc0f882c000a6d0a7c8cab9070715e60e999",
+      "image_only": "6044587395f1a23c8ed4c56dc44160c854bcd002cd89dbac4623422a73dad1f5"
+    }
+  }
+}

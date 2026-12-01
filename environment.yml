@@ -1,0 +1,31 @@
+# Linux, x86_64. Package versions used for the release verification.
+name: noema
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - git
+  - curl
+  - unzip
+  - openjdk=17
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.5.1+cu121
+      - torchvision==0.20.1+cu121
+      - transformers==5.15.0
+      - accelerate==1.14.0
+      - huggingface-hub==1.27.0
+      - safetensors==0.8.0
+      - easydict==1.13
+      - PyYAML==6.0.3
+      - numpy==2.4.6
+      - scipy==1.17.1
+      - pandas==3.0.5
+      - h5py==3.16.0
+      - nibabel==5.4.2
+      - pillow==12.3.0
+      - matplotlib==3.11.1
+      - tqdm==4.70.0
+      - pycocoevalcap==1.2
+      - laion-fmri @ git+https://github.com/ViCCo-Group/LAION-fMRI.git@cfd41f7c7a48d254ce9d59241d878f0f8462b15f

@@ -1,0 +1,69 @@
+{
+  "dataset": "vif",
+  "checkpoint": {
+    "epoch": 300,
+    "weights": "ema"
+  },
+  "participants": [
+    {
+      "dataset": "vif",
+      "subject": "sub-01",
+      "enc_image_raw": 0.3372251093387604,
+      "enc_image_nc": 0.8394622802734375,
+      "dec_image_top1_pct": 99.66666666666666,
+      "dec_caption_cider_x100": 10.751011698945435,
+      "xreg_raw": 0.34242543149175064,
+      "xreg_nc": 0.9653370687455842,
+      "xreg_image_raw": 0.5149953004085657,
+      "xreg_image_nc": 1.3832476915735188
+    },
+    {
+      "dataset": "vif",
+      "subject": "sub-03",
+      "enc_image_raw": 0.3552749752998352,
+      "enc_image_nc": 0.8712908029556274,
+      "dec_image_top1_pct": 99.84444444444445,
+      "dec_caption_cider_x100": 10.688234167821351,
+      "xreg_raw": 0.335000039051686,
+      "xreg_nc": 0.947533335856029,
+      "xreg_image_raw": 0.5122606243406024,
+      "xreg_image_nc": 1.3681379999433245
+    },
+    {
+      "dataset": "vif",
+      "subject": "sub-05",
+      "enc_image_raw": 0.3354063630104065,
+      "enc_image_nc": 0.8332345485687256,
+      "dec_image_top1_pct": 99.75555555555555,
+      "dec_caption_cider_x100": 10.768403330420826,
+      "xreg_raw": 0.33662697424491245,
+      "xreg_nc": 0.9670656002832182,
+      "xreg_image_raw": 0.5022082726160685,
+      "xreg_image_nc": 1.3642081943425266
+    },
+    {
+      "dataset": "vif",
+      "subject": "sub-06",
+      "enc_image_raw": 0.30633822083473206,
+      "enc_image_nc": 0.8955557942390442,
+      "dec_image_top1_pct": 89.36666666666666,
+      "dec_caption_cider_x100": 10.231671227695907,
+      "xreg_raw": 0.3486512903656278,
+      "xreg_nc": 1.0941129058599472,
+      "xreg_image_raw": 0.4977607820715223,
+      "xreg_image_nc": 1.5313508919307164
+    },
+    {
+      "dataset": "vif",
+      "subject": "sub-07",
+      "enc_image_raw": 0.29297688603401184,
+      "enc_image_nc": 0.8713547587394714,
+      "dec_image_top1_pct": 92.83333333333333,
+      "dec_caption_cider_x100": 10.384836659928856,
+      "xreg_raw": 0.3487061257873263,
+      "xreg_nc": 1.1110390509877885,
+      "xreg_image_raw": 0.4790778066430773,
+      "xreg_image_nc": 1.4977841104779925
+    }
+  ]
+}

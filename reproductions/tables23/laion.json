@@ -1,0 +1,70 @@
+{
+  "dataset": "vif",
+  "checkpoint": {
+    "epoch": 300,
+    "weights": "ema",
+    "sha256": "1e4753101f2017ed6afc6b3bc2d963699b28a195dafe6f2e325610254ef2bcc8"
+  },
+  "participants": [
+    {
+      "dataset": "vif",
+      "subject": "sub-01",
+      "enc_image_raw": 0.341101735830307,
+      "enc_image_nc": 0.8518800139427185,
+      "dec_image_top1_pct": 99.37777777777777,
+      "dec_caption_cider_x100": 11.326906105290675,
+      "xreg_raw": 0.34246166614872037,
+      "xreg_nc": 0.9656267906680251,
+      "xreg_image_raw": 0.5156848105517301,
+      "xreg_image_nc": 1.3857921181303081
+    },
+    {
+      "dataset": "vif",
+      "subject": "sub-03",
+      "enc_image_raw": 0.3568737208843231,
+      "enc_image_nc": 0.8748469352722168,
+      "dec_image_top1_pct": 99.67777777777778,
+      "dec_caption_cider_x100": 11.362358228514903,
+      "xreg_raw": 0.33520829086857185,
+      "xreg_nc": 0.9481728628277779,
+      "xreg_image_raw": 0.5141217691557748,
+      "xreg_image_nc": 1.373523327282497
+    },
+    {
+      "dataset": "vif",
+      "subject": "sub-05",
+      "enc_image_raw": 0.33491262793540955,
+      "enc_image_nc": 0.8310976624488831,
+      "dec_image_top1_pct": 99.73333333333333,
+      "dec_caption_cider_x100": 10.441201381967199,
+      "xreg_raw": 0.3368070583903428,
+      "xreg_nc": 0.9674943057876645,
+      "xreg_image_raw": 0.5027280034440936,
+      "xreg_image_nc": 1.365613083044688
+    },
+    {
+      "dataset": "vif",
+      "subject": "sub-06",
+      "enc_image_raw": 0.3049590289592743,
+      "enc_image_nc": 0.8919007182121277,
+      "dec_image_top1_pct": 88.91111111111113,
+      "dec_caption_cider_x100": 10.569370976395366,
+      "xreg_raw": 0.34876948978219713,
+      "xreg_nc": 1.0945617752415793,
+      "xreg_image_raw": 0.49823984588895526,
+      "xreg_image_nc": 1.5331797565732683
+    },
+    {
+      "dataset": "vif",
+      "subject": "sub-07",
+      "enc_image_raw": 0.2929791808128357,
+      "enc_image_nc": 0.8715054392814636,
+      "dec_image_top1_pct": 92.46666666666667,
+      "dec_caption_cider_x100": 12.29565220827043,
+      "xreg_raw": 0.34820109882525035,
+      "xreg_nc": 1.109451206241335,
+      "xreg_image_raw": 0.47871764387403215,
+      "xreg_image_nc": 1.4966339077268327
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "tables/tab_ood.tex",
+  "source_sha256": "b6e054cc2650b212d5123928dde6eb8f8a6a0ef067bc74e30408826a5b1863aa",
+  "original_results_sha256": "c7881a369a776d96caaab0532b8ad46592c0ec6703c7d0a3b35fb7443810bf94",
+  "blocks": {
+    "ood": {
+      "n_images": 371,
+      "image_ids_sha256": "82c8f6624b0389d1a6bc469d5a4b18843db2426fadafae7d588b6a2bf1cf2b44",
+      "mean_sd": {
+        "enc_image": ["0.240", "0.041"],
+        "dec_image": ["85.2", "9.9"],
+        "dec_caption": ["9.15", "0.83"],
+        "xreg": ["0.321", "0.012"],
+        "xreg_image": ["0.432", "0.032"]
+      }
+    },
+    "test_4rep": {
+      "n_images": 240,
+      "image_ids_sha256": "8709e342b1bb2867f8f2f7bcbb69e249f0a8a994727a06d7178ab7e7319cd03b",
+      "mean_sd": {
+        "enc_image": ["0.222", "0.037"],
+        "dec_image": ["91.3", "11.4"],
+        "dec_caption": ["10.17", "0.70"],
+        "xreg": ["0.304", "0.007"],
+        "xreg_image": ["0.418", "0.017"]
+      }
+    }
+  }
+}

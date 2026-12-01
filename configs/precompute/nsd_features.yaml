@@ -1,0 +1,20 @@
+subject: subj01
+backbone:
+  model_id: facebook/dinov3-vits16-pretrain-lvd1689m
+  image_size: 224
+  batch_size: 64
+  dtype: bfloat16
+  revision: 114c1379950215c8b35dfcd4e90a5c251dde0d32
+data:
+  dataset: nsd
+  nsd_root: data/nsd/source
+  subjects:
+  - subj01
+  - subj02
+  - subj03
+  - subj04
+  - subj05
+  - subj06
+  - subj07
+  - subj08
+  cache_path: data/nsd/cache/nsd_desc-DINOv3small_patchtokens_mindeye2-224_allsub.h5
