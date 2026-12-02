@@ -1,10 +1,44 @@
+<div align="center">
+
 # Noema
 
 **Toward a Digital Visual Brain with One Promptable Model**
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.01183-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.01183)
+[![Project page](https://img.shields.io/badge/Noema-project%20page-2ea44f)](https://ppwangyc.github.io/projects/noema/)
+[![Hugging Face model](https://img.shields.io/badge/Hugging%20Face-model-ffd21e?logo=huggingface&logoColor=black)](https://huggingface.co/PPWangyc/Noema)
+[![Hugging Face dataset](https://img.shields.io/badge/Hugging%20Face-dataset-ffd21e?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/PPWangyc/Noema-data)
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+</div>
+
 Noema uses a shared Transformer encoder and decoder to answer five questions about visual cortex. It can predict brain activity from an image, retrieve an image or generate a caption from brain activity, and predict activity in held-out voxels given a measured region, with or without the image. [How the model works](docs/model.md)
 
-[Paper on arXiv](https://arxiv.org/abs/2612.01183) · [Project page](https://ppwangyc.github.io/projects/noema/) · [Model checkpoints on Hugging Face](https://huggingface.co/PPWangyc/Noema) · [Dataset on Hugging Face](https://huggingface.co/datasets/PPWangyc/Noema-data) · [Training](docs/training.md) · [Evaluation](docs/evaluation.md) · [OOD experiments](docs/analyses.md)
+<p align="center">
+  <img src="docs/images/noema_overview.webp" width="95%" alt="Noema overview: one model predicts fMRI responses from an image, retrieves images and generates captions from fMRI, and completes unobserved voxels from measured V1">
+</p>
+<p align="center">
+  <em>Encoding, decoding and completion with a single model. The same weights predict the fMRI
+  response to an image, retrieve the image or write a caption from fMRI, and complete unobserved
+  voxels from measured V1, with or without the image.</em>
+</p>
+
+## News
+
+* **[2026/12]** The Noema preprint is on [arXiv](https://arxiv.org/abs/2612.01183). The code, the
+  [checkpoints](https://huggingface.co/PPWangyc/Noema) and the
+  [data](https://huggingface.co/datasets/PPWangyc/Noema-data) are released, with a
+  [project page](https://ppwangyc.github.io/projects/noema/) that runs the model in your browser.
+
+## Contents
+
+* [Which checkpoint should I use?](#which-checkpoint-should-i-use)
+* [First prediction on CPU](#first-prediction-on-cpu)
+* [Reproduce the experiments](#reproduce-the-experiments)
+* [Documentation](#documentation)
+* [Citation](#citation)
+* [Acknowledgements](#acknowledgements)
+* [License](#license)
 
 ## Which checkpoint should I use?
 
@@ -66,4 +100,47 @@ python -m pip install --no-deps -e .
    ```
 4. **Train from scratch.** With the prepared inputs, run `python src/fourm.py --config configs/laion.yaml` or `python src/fourm.py --config configs/nsd.yaml`. Each recipe trains all five tasks on single trials. Natural-image TEST scores average repeats at input and were used during development. [Training budgets and checkpoint selection](docs/training.md)
 
-For the release checks and their scope, see the [verification record](docs/verification.md).
+## Documentation
+
+* [How the model works](docs/model.md)
+* [Prepare the data](docs/data.md)
+* [Training budgets and checkpoint selection](docs/training.md)
+* [Evaluation and exact comparison](docs/evaluation.md)
+* [OOD experiments](docs/analyses.md)
+* [Verification record](docs/verification.md): the release checks and their scope
+
+## Citation
+
+If you find Noema useful in your research, please cite:
+
+```bibtex
+@article{wang2026noema,
+  title   = {Noema: Toward a Digital Visual Brain with One Promptable Model},
+  author  = {Wang, Yanchen and Xu, Yunlong and Wilson, Josh and Zhang, Ruohan and
+             Hsu, Joy and Adeli, Ehsan},
+  journal = {arXiv preprint arXiv:2612.01183},
+  year    = {2026}
+}
+```
+
+## Acknowledgements
+
+Noema is trained and evaluated on [LAION-fMRI](https://laion-fmri.hebartlab.com/), acquired and
+released by the ViCCo Group / Hebart Lab, and on the
+[Natural Scenes Dataset](https://naturalscenesdataset.org/), prepared from the
+[MindEye2](https://github.com/MedARC-AI/MindEyeV2) release. Image inputs are frozen
+[DINOv3](https://github.com/facebookresearch/dinov3) features. We thank the authors of these
+projects for releasing their data and code. Please cite the datasets and follow their terms when
+you use them.
+
+Stimulus images are not part of this repository or of the Hub releases. Obtain them from the
+providers under their agreements. The photographs on the project page are
+[THINGSplus](https://doi.org/10.3758/s13428-023-02110-8) object images, which their authors
+released as public-domain examples, taken from the LAION-fMRI shared test set.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The datasets keep their
+own terms: the LAION-fMRI brain data and annotations are CC0 1.0, its stimulus images fall under
+the provider's terms of use, and NSD falls under the NSD Data Access Agreement.
+[Data sources and terms](docs/data.md)
