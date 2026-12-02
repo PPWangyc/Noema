@@ -19,7 +19,7 @@ bash scripts/prepare_sources.sh models
 
 ## ViF (LAION-fMRI) prepared dataset
 
-The private Noema dataset provides the five cleaned single-trial response matrices with the exact voxel ordering, noise ceilings, ROI masks, token layout, trial-to-image mapping and TRAIN/TEST/OOD assignments. It also contains the complete public human-caption text and the model's cached caption tokens. Download it into the checkout, then verify the files and install the two caption files at their configured paths. [Noema-data](https://huggingface.co/datasets/PPWangyc/Noema-data) · [Dataset card and file schema](dataset_card.md)
+The Noema dataset provides the five cleaned single-trial response matrices with the exact voxel ordering, noise ceilings, ROI masks, token layout, trial-to-image mapping and TRAIN/TEST/OOD assignments. It also contains the complete public human-caption text and the model's cached caption tokens. Download it into the checkout, then verify the files and install the two caption files at their configured paths. [Noema-data](https://huggingface.co/datasets/PPWangyc/Noema-data) · [Dataset card and file schema](dataset_card.md)
 
 ```bash
 hf download PPWangyc/Noema-data --repo-type dataset \

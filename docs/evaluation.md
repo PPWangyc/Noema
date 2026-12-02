@@ -9,7 +9,7 @@ Within each experiment, all five tasks and all participants in a dataset use one
 
 ## Reproduce the Noema row of Table 1
 
-Use the full experiment environment and prepare one dataset. Use the supplied DINOv3 feature-extraction configuration. NSD preparation downloads the BrainHub caption references. LAION-fMRI preparation installs the human captions. If the GPU machine is offline, run `python scripts/checkpoint.py nsd --download` or `python scripts/checkpoint.py laion --download` on a connected machine first. The two models are available to users with access to the private repositories. [Setup](../README.md) · [Prepare the inputs](data.md) · [Verified runs](verification.md)
+Use the full experiment environment and prepare one dataset. Use the supplied DINOv3 feature-extraction configuration. NSD preparation downloads the BrainHub caption references. LAION-fMRI preparation installs the human captions. If the GPU machine is offline, run `python scripts/checkpoint.py nsd --download` or `python scripts/checkpoint.py laion --download` on a connected machine first. The two models are in the public Hugging Face model repository. [Setup](../README.md) · [Prepare the inputs](data.md) · [Verified runs](verification.md)
 
 ```bash
 bash scripts/reproduce_table1.sh nsd
@@ -29,7 +29,7 @@ If a cluster worker reports `AF_UNIX path too long`, set `export TMPDIR=/tmp` on
 
 ## Reproduce the full Noema row in Tables 2 and 3
 
-Both ablation tables use the same independently trained full model as their reference. Use `nsd-tables23` for NSD and `laion-tables23` for LAION-fMRI. Inputs and scoring follow Table 1. The commands select the matching weights from the private model repository, run inference and compare all five means and five sample SDs per dataset. [Checkpoint manifest](../checkpoints.json)
+Both ablation tables use the same independently trained full model as their reference. Use `nsd-tables23` for NSD and `laion-tables23` for LAION-fMRI. Inputs and scoring follow Table 1. The commands select the matching weights from the model repository, run inference and compare all five means and five sample SDs per dataset. [Checkpoint manifest](../checkpoints.json)
 
 ```bash
 bash scripts/reproduce_tables.sh 23 nsd

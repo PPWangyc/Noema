@@ -4,7 +4,7 @@
 
 Noema uses a shared Transformer encoder and decoder to answer five questions about visual cortex. It can predict brain activity from an image, retrieve an image or generate a caption from brain activity, and predict activity in held-out voxels given a measured region, with or without the image. [How the model works](docs/model.md)
 
-[Model checkpoints on Hugging Face](https://huggingface.co/PPWangyc/Noema) · [Dataset on Hugging Face](https://huggingface.co/datasets/PPWangyc/Noema-data) · [Training](docs/training.md) · [Evaluation](docs/evaluation.md) · [OOD experiments](docs/analyses.md)
+[Paper on arXiv](https://arxiv.org/abs/2612.01183) · [Project page](https://ppwangyc.github.io/projects/noema/) · [Model checkpoints on Hugging Face](https://huggingface.co/PPWangyc/Noema) · [Dataset on Hugging Face](https://huggingface.co/datasets/PPWangyc/Noema-data) · [Training](docs/training.md) · [Evaluation](docs/evaluation.md) · [OOD experiments](docs/analyses.md)
 
 ## Which checkpoint should I use?
 
@@ -17,16 +17,15 @@ All five tasks in a row use the same weights for that dataset. Tables 2 and 3 re
 
 ## First prediction on CPU
 
-From an account with access to the private GitHub and Hugging Face repositories, run the following with Python 3.11.
+Run the following with Python 3.11.
 
 ```bash
-git clone git@github.com:PPWangyc/Noema.git
+git clone https://github.com/PPWangyc/Noema.git
 cd Noema
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
 python -m pip install -e .
-hf auth login
 python scripts/checkpoint.py laion --download
 OMP_NUM_THREADS=2 python examples/predict_region.py --dataset laion
 ```
@@ -50,7 +49,7 @@ conda activate noema
 python -m pip install --no-deps -e .
 ```
 
-1. **Prepare the inputs.** Download the LAION-fMRI responses and captions from the private Hub dataset, or build NSD from the pinned MindEye2 release and official NSD files. Use the supplied DINOv3-S extraction configuration; numerical differences across environments can affect exact reproduction. [Prepare the data](docs/data.md)
+1. **Prepare the inputs.** Download the LAION-fMRI responses and captions from the Hub dataset, or build NSD from the pinned MindEye2 release and official NSD files. Use the supplied DINOv3-S extraction configuration; numerical differences across environments can affect exact reproduction. [Prepare the data](docs/data.md)
 2. **Reproduce the natural-image tables.** Choose your dataset and the paper row. Each command loads the matching checkpoint, runs all five tasks and compares their means and sample standard deviations with the printed values. One run per dataset covers the full Noema row in both Tables 2 and 3. [Data, outputs and exact comparison](docs/evaluation.md)
 
    ```bash

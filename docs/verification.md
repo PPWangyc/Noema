@@ -35,7 +35,7 @@ The same LAION-fMRI checkpoint ran all five tasks on 371 OOD images and separate
 
 | Component | Check |
 | --- | --- |
-| Checkpoints | Downloaded both Table 1 weights and both Tables 2 and 3 weights from the private model repository into empty checkpoint directories. Verified all four SHA-256 hashes, voxel layouts and CPU image-only and image-plus-V1 forward passes. [Checkpoint manifest](../checkpoints.json) |
+| Checkpoints | Downloaded both Table 1 weights and both Tables 2 and 3 weights from the model repository into empty checkpoint directories. Verified all four SHA-256 hashes, voxel layouts and CPU image-only and image-plus-V1 forward passes. [Checkpoint manifest](../checkpoints.json) |
 | Prepared data | Compared all 159,280 serialized LAION-fMRI trial responses with the acquisition arrays, matched the five voxel layouts to the checkpoint, and checked both datasets' image IDs and cache alignment. The training loader reproduced a sub-01 single trial and the TEST loader reproduced a repeat mean from the original betas and features. [Data guide and pinned download](data.md) |
 | Training recipe | Matched all 120 archived five-task checkpoint-selection scores and their tie-breakers. Verified image splits, trial counts and voxel layouts for all nine participants. On reduced-size CPU inputs, both recipes ran optimizer updates for all five tasks and changed the shared model weights. [Training and selection](training.md) |
 

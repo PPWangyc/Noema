@@ -61,7 +61,7 @@ The ViF betas were z-scored per voxel within each acquisition session using popu
 
 ## Train or evaluate Noema
 
-Run these commands from a configured Noema checkout. Obtain stimulus access from the provider for the DINO feature step. That step needs an approved local copy of the original stimuli. The private Hub repositories require your authorized Hugging Face account. [Environment and checkpoints](https://github.com/PPWangyc/Noema) · [Data preparation](https://github.com/PPWangyc/Noema/blob/main/docs/data.md) · [ViF stimulus agreement](https://laion-fmri.hebartlab.com/terms)
+Run these commands from a configured Noema checkout. Obtain stimulus access from the provider for the DINO feature step. That step needs an approved local copy of the original stimuli. [Environment and checkpoints](https://github.com/PPWangyc/Noema) · [Data preparation](https://github.com/PPWangyc/Noema/blob/main/docs/data.md) · [ViF stimulus agreement](https://laion-fmri.hebartlab.com/terms)
 
 ```bash
 export PYTHONPATH="$PWD/src${PYTHONPATH:+:$PYTHONPATH}"
